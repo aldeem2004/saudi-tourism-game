@@ -1,0 +1,13 @@
+# Project Requirements
+
+## Node.js Dependencies:
+express
+cors
+
+## Installation:
+To install the dependencies, run:
+npm install express cors
+
+## Execution:
+To start the server, run:
+node game/server.js
