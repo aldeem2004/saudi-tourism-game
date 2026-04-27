@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Saudi Eco Adventure</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<audio id="bg" src="sounds/bg.mp3" loop></audio>
+<audio id="win" src="sounds/win.mp3"></audio>
+<audio id="lose" src="sounds/lose.mp3"></audio>
+
+<div id="startScreen">
+
+<h1>مغامرة السياحة البيئية</h1>
+
+<input id="name" placeholder="اسمك">
+
+<img src="images/girl.png" class="avatar" onclick="pick('girl',this)">
+<img src="images/boy.png" class="avatar" onclick="pick('boy',this)">
+
+<br>
+
+<button onclick="startGame()">ابدأ</button>
+
+</div>
+
+<div id="ui" class="hidden">
+
+<h3 id="playerName"></h3>
+
+<p>النقاط: <span id="score">0</span></p>
+
+<p>الوقت: <span id="timer">300</span></p>
+
+</div>
+
+<div id="gameArea" class="hidden">
+
+<div id="player">
+<img id="playerSprite" src="images/girl.png">
+</div>
+
+<div class="place" id="place0"><img src="images/farasan.jpg"></div>
+<div class="place" id="place1"><img src="images/ahsa.jpg"></div>
+<div class="place" id="place2"><img src="images/edge.jpg"></div>
+<div class="place" id="place3"><img src="images/ula.jpg"></div>
+
+<div class="place" id="place4"><img src="images/abhar.jpg"></div>
+<div class="place" id="place5"><img src="images/faifa.jpg"></div>
+<div class="place" id="place6"><img src="images/shafa.jpg"></div>
+<div class="place" id="place7"><img src="images/greenmountain.jpg"></div>
+
+<div class="place" id="place8"><img src="images/asir.jpg"></div>
+<div class="place" id="place9"><img src="images/khuraim.jpg"></div>
+<div class="place" id="place10"><img src="images/raghadan.jpg"></div>
+<div class="place" id="place11"><img src="images/redsea.jpg"></div>
+
+<div class="place" id="place12"><img src="images/riyadhgreen.jpg"></div>
+<div class="place" id="place13"><img src="images/neom.jpg"></div>
+
+</div>
+
+<div id="qBox" class="modal hidden">
+
+<div class="card">
+
+<h2 id="qText"></h2>
+
+<button onclick="answer(true)">صح</button>
+<button onclick="answer(false)">خطأ</button>
+
+</div>
+</div>
+
+<div id="endScreen" class="modal hidden">
+
+<div class="card">
+
+<h1>انتهت اللعبة</h1>
+<h2 id="finalScore"></h2>
+
+<div class="chart-container">
+    <canvas id="analyticsChart"></canvas>
+</div>
+
+<button onclick="location.reload()">إعادة</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
